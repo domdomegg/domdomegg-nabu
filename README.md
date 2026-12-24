@@ -2,6 +2,8 @@
 
 A drop-in replacement for the stock "Okay Nabu" wake word on the Home Assistant Voice PE. It hears you much more often in real use, for about the same number of false wakes.
 
+[Compare it with the stock one in your browser](https://adamjones.me/wake-word-tester/).
+
 ## Install it
 
 ### Option 1 (recommended): Wake word library
